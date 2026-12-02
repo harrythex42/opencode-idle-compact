@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+# 私人：任务单与参考资料不公开
+docs/tasks/
+docs/reference/
+*.backup
